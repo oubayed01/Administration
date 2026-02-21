@@ -1,0 +1,14 @@
+.p{
+    text-align: center;
+    font-size: medium;
+    font-style: italic;
+    text-decoration: solid;
+    margin-bottom: 0%!important;
+    display: block;
+}
+
+.text{
+    font-size: 20px;
+    font-style: italic;
+    text-decoration: solid;
+}

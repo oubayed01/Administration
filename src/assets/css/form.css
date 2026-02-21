@@ -1,0 +1,118 @@
+.container-admin{
+  display: flex;
+  justify-content: center;
+}
+
+.container-form{
+  display: block;
+  justify-content: center;
+  width: 90%;
+}
+
+  
+  .form-group {
+    display: flex;
+    margin: 5% 0;
+  }
+  
+  .div-form {
+    margin-top: 2%;
+    width: 50%;
+  }
+  
+  .button,
+  .input {
+    box-shadow: 0 6px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  }
+  
+  .button:hover {
+    box-shadow: 0 12px 16px 0 rgba(0, 0, 0, 0.24), 0 17px 50px 0 rgba(0, 0, 0, 0.19);
+  }
+  
+  .button-close {
+    background-color: red;
+    font-size: 20px;
+    padding: 0.5% 2%;
+    border-radius: 5px;
+    margin: 10px 0px;
+    cursor: pointer;
+    border: none;
+  }
+
+label{
+  color: #FF0000;
+}
+  
+.submit{
+  background-color: rgb(150, 206, 150);
+  font-size: 20px;
+  padding: 0.5% 2%;
+  border-radius: 5px;
+  float: right;
+  margin: 10px 0px;
+  cursor: pointer;
+  border: none;
+}
+
+  .button-submit {
+    background-color: rgb(150, 206, 150);
+    font-size: 25px;
+    padding: 0.5% 2%;
+    border-radius: 5px;
+    margin: 10px 0px;
+    cursor: pointer;
+    border: none;
+    width: 25%;
+  }
+  
+  .buttons {
+    margin-top: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .buttons-stepper {
+    margin-top: 10%;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .buttons-edit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .button-add {
+    display: inline-flex;
+    border-radius: 10px;
+    background-color: green;
+    width: 11%;
+    margin-top: 1%;
+    align-items: center;
+    padding-left: 1%;
+    color: #fff;
+    box-shadow: #fff;
+  }
+
+  .button-next {
+    background-color: #31438f;
+    font-size: 20px;
+    padding: 0.5% 2%;
+    border-radius: 5px;
+    float: right;
+    margin: 10px 0px;
+    cursor: pointer;
+    border: none;
+  }
+  
+  .button-back {
+    background-color: #FF0000;
+    font-size: 20px;
+    padding: 0.5% 2%;
+    border-radius: 5px;
+    margin: 10px 0px;
+    cursor: pointer;
+    border: none;
+  }
